@@ -1,8 +1,6 @@
 module github.com/takaishi/awscost
 
-go 1.22
-
-toolchain go1.25.0
+go 1.25.0
 
 require (
 	github.com/aws/aws-lambda-go v1.41.0
@@ -41,6 +39,6 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rivo/uniseg v0.4.4 // indirect
 	golang.org/x/image v0.11.0 // indirect
-	golang.org/x/net v0.17.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
